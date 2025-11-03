@@ -1,0 +1,21 @@
+# .gitignore for SaijinOS Light
+*.pyc
+__pycache__/
+.venv/
+*.log
+*.db
+.env
+.DS_Store
+Thumbs.db
+
+# 大きなファイル
+*.safetensors
+*.bin
+*.gguf
+models/
+audio_output/
+
+# 一時ファイル
+temp/
+tmp/
+*.tmp

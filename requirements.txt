@@ -1,0 +1,10 @@
+# 軽量版用の依存関係
+streamlit>=1.28.0
+win32com.client
+pyyaml>=6.0
+pathlib
+asyncio
+wave
+struct
+math
+random
